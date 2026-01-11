@@ -1,0 +1,27 @@
+.container {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.toDo,
+.inProgress,
+.done {
+  border: 1px solid black;
+  min-height: 500px;
+  padding: 10px;
+  min-width: 340px;
+}
+.item {
+  list-style: none;
+  margin-bottom: 10px;
+}
+input {
+  padding: 10px;
+}
+button {
+  background-color: black;
+  padding: 8px;
+  color: white;
+  margin-left: 10px;
+}
